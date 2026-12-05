@@ -5,6 +5,7 @@ DOMAIN-SUFFIX,11-c3.bigdata.ctc.neo.xiaomi.com
 DOMAIN-SUFFIX,3px.axp.amazon-adsystem.com
 DOMAIN-SUFFIX,3rdupgrade.pandora.xiaomi.com
 DOMAIN-SUFFIX,5-c3.bigdata.ctc.neo.xiaomi.com
+DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 DOMAIN-SUFFIX,a-ring-fallback.msedge.net
 DOMAIN-SUFFIX,a-ring.msedge.net
 DOMAIN-SUFFIX,a.hl.mi.com
@@ -264,7 +265,6 @@ DOMAIN-SUFFIX,adsfs.oppomobile.com
 DOMAIN-SUFFIX,adskit.juno.alexa.amazon.dev
 DOMAIN-SUFFIX,adstore.response.gcp.eastus.trafficmanager.net
 DOMAIN-SUFFIX,adsyndication.msn.com
-DOMAIN-SUFFIX,adsyndication.msn.com.nsatc.net
 DOMAIN-SUFFIX,adts.lgtvcommon.com
 DOMAIN-SUFFIX,adv.l7.34.sec.miui.com
 DOMAIN-SUFFIX,adv.sec.intl.miui.com
@@ -772,7 +772,6 @@ DOMAIN-SUFFIX,c01-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,c1.microsoft.com
 DOMAIN-SUFFIX,c3-bgp.pandora.xiaomi.com
 DOMAIN-SUFFIX,c3mini.pandora.xiaomi.com
-DOMAIN-SUFFIX,c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
 DOMAIN-SUFFIX,ca-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ca-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ca-rdx2-lgtvsdp-com.aws-prd.net
@@ -1017,7 +1016,6 @@ DOMAIN-SUFFIX,conf-in-dc.heytapdl.com
 DOMAIN-SUFFIX,conf-in-dc.heytapmobile.com
 DOMAIN-SUFFIX,conf-sg-dc.heytapdl.com
 DOMAIN-SUFFIX,confiant.msn.com
-DOMAIN-SUFFIX,config.fp.measure.office.com.homeonair.net
 DOMAIN-SUFFIX,conn-service-cn-03.allawntech.com
 DOMAIN-SUFFIX,conn-service-cn-04.allawntech.com
 DOMAIN-SUFFIX,conn-service-cn-05.allawntech.com
@@ -1189,8 +1187,6 @@ DOMAIN-SUFFIX,eaus2watcab02.blob.core.windows.net
 DOMAIN-SUFFIX,ec-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ec-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ec-rdx2-lgtvsdp-com.aws-prd.net
-DOMAIN-SUFFIX,ecs.nel.measure.office.net.edf.fr
-DOMAIN-SUFFIX,ecs.nel.measure.office.net.grt.edf.fr
 DOMAIN-SUFFIX,ecs.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,ee-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ee-info-lgsmartad-com.aws-prd.net
@@ -1281,7 +1277,6 @@ DOMAIN-SUFFIX,ex-romsp-unifyconfig.vivoglobal.com
 DOMAIN-SUFFIX,excel-telemetry.officeapps.live.com
 DOMAIN-SUFFIX,excel-telemetry.wac.trafficmanager.net
 DOMAIN-SUFFIX,excelonline.nel.measure.office.net.homeonair.net
-DOMAIN-SUFFIX,exo.nel.measure.office.net.homeonair.net
 DOMAIN-SUFFIX,experiments.apple.com
 DOMAIN-SUFFIX,experiments.apple.com.edgekey.net
 DOMAIN-SUFFIX,extlog.snssdk.com
@@ -1685,6 +1680,7 @@ DOMAIN-SUFFIX,in-apponrt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-apport-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-apppnrt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-appprt-stsdk.vivoglobal.com
+DOMAIN-SUFFIX,in-asimov-leafs-events-data.trafficmanager.net
 DOMAIN-SUFFIX,in-cfg-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-cota.vivoglobal.com
 DOMAIN-SUFFIX,in-ctdbonrt-stsdk.vivoglobal.com
@@ -1707,6 +1703,8 @@ DOMAIN-SUFFIX,in-protect-dev.sec.intl.miui.com
 DOMAIN-SUFFIX,in-prt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,in-rt-stsdk.vivoglobal.com
+DOMAIN-SUFFIX,in-st-exappupgrade.vivoglobal.com
+DOMAIN-SUFFIX,in-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,in-third-appstore.vivoglobal.com
 DOMAIN-SUFFIX,in-timesync.vivoglobal.com
 DOMAIN-SUFFIX,in-vcode-api.vivoglobal.com
@@ -1785,7 +1783,6 @@ DOMAIN-SUFFIX,jp-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,jp-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,js.cdn.applicationinsights.io
 DOMAIN-SUFFIX,js.monitor.azure.com
-DOMAIN-SUFFIX,js.monitor.azure.com.homeonair.net
 DOMAIN-SUFFIX,js0.cdn.applicationinsights.io
 DOMAIN-SUFFIX,js0.tst.applicationinsights.io
 DOMAIN-SUFFIX,js1.cdn.applicationinsights.io
@@ -1914,7 +1911,6 @@ DOMAIN-SUFFIX,lk-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,lk-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ln-ring-fallback.msedge.net
 DOMAIN-SUFFIX,ln-ring.msedge.net
-DOMAIN-SUFFIX,location-i18n.tiktok.com
 DOMAIN-SUFFIX,location-i18n.tiktokv.com
 DOMAIN-SUFFIX,location-ie.tiktokv.eu
 DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net
@@ -2872,9 +2868,11 @@ DOMAIN-SUFFIX,pe-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,performance-partners.apple.com
 DOMAIN-SUFFIX,pg-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,pgtbr1-excel-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtbr1-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtbr2-excel-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtbr2-word-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgtca1-excel-telemetry-vip.officeapps.live.com
+DOMAIN-SUFFIX,pgtca1-word-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu1-excel-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu1-powerpoint-telemetry-vip.officeapps.live.com
 DOMAIN-SUFFIX,pgteu1-word-telemetry-vip.officeapps.live.com
@@ -3114,6 +3112,7 @@ DOMAIN-SUFFIX,rtlog16-normal.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-platform-useast5.us.tiktokv.com
 DOMAIN-SUFFIX,rtlog16-tmp-normal-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com
+DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 DOMAIN-SUFFIX,rtlog17-normal-useast1a.tiktokv.com
 DOMAIN-SUFFIX,rtlog17-normal-useast2a.tiktokv.com
 DOMAIN-SUFFIX,rtlog17-normal.tiktokv.com
@@ -3197,7 +3196,6 @@ DOMAIN-SUFFIX,ru-prt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,ru-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,ru-register.xmpush.global.xiaomi.com
 DOMAIN-SUFFIX,ru-romsp-unifyconfig.vivoglobal.com
-DOMAIN-SUFFIX,ru-rt-stsdk.vivoglobal.com
 DOMAIN-SUFFIX,ru-st-exappupgrade.vivoglobal.com
 DOMAIN-SUFFIX,ru-st-sl.vivoglobal.com
 DOMAIN-SUFFIX,ru-stsdk.vivoglobal.com
@@ -3539,6 +3537,7 @@ DOMAIN-SUFFIX,sys.intl.xiaomi.com
 DOMAIN-SUFFIX,sys.tv.india.xiaomi.com
 DOMAIN-SUFFIX,sz-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,sz-info-lgsmartad-com.aws-prd.net
+DOMAIN-SUFFIX,t-ring-fallback-s2.msedge.net
 DOMAIN-SUFFIX,t-ring-fallback.msedge.net
 DOMAIN-SUFFIX,t-ring-fallbacks1.msedge.net
 DOMAIN-SUFFIX,t-ring-s2.msedge.net
@@ -3797,16 +3796,12 @@ DOMAIN-SUFFIX,unagi.amazon.se
 DOMAIN-SUFFIX,unagi.amazon.sg
 DOMAIN-SUFFIX,update.avlyun.sec.miui.com
 DOMAIN-SUFFIX,upgrade.pandora.xiaomi.com
-DOMAIN-SUFFIX,upload.fp.measure.office.com.homeonair.net
-DOMAIN-SUFFIX,upload2.fp.measure.office.com.homeonair.net
 DOMAIN-SUFFIX,upu.samsungelectronics.com
 DOMAIN-SUFFIX,ureca.samsungapps.com
 DOMAIN-SUFFIX,us-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,us-east.ono.axp.amazon-adsystem.com
 DOMAIN-SUFFIX,us-info-lgsmartad-com.aws-prd.net
-DOMAIN-SUFFIX,us-mesh-events-data-leafs.trafficmanager.net
 DOMAIN-SUFFIX,us-rdx2-lgtvsdp-com.aws-prd.net
-DOMAIN-SUFFIX,us-report.gras.samsungdm.com
 DOMAIN-SUFFIX,us.ekatox.com
 DOMAIN-SUFFIX,us.tv.global.mi.com
 DOMAIN-SUFFIX,us1-excel-telemetry.officeapps.live.com
