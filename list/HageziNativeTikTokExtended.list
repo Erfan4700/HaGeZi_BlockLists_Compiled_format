@@ -26,12 +26,10 @@ DOMAIN-SUFFIX,gpm-mon-va.byteoversea.com
 DOMAIN-SUFFIX,gpm-mon-va-useast1a.byteoversea.com
 DOMAIN-SUFFIX,gpm-mon-va-useast2a.byteoversea.com
 DOMAIN-SUFFIX,log.byteoversea.com
-DOMAIN-SUFFIX,log-tiktok.byteoversea.net
 DOMAIN-SUFFIX,log15.byteoversea.com
 DOMAIN-SUFFIX,log16.byteoversea.com
 DOMAIN-SUFFIX,maliva-mcs.byteoversea.com
 DOMAIN-SUFFIX,maliva-mcs-useast2a.byteoversea.com
-DOMAIN-SUFFIX,mcs-tiktok.byteoversea.net
 DOMAIN-SUFFIX,mon.byteoversea.com
 DOMAIN-SUFFIX,mon-csj-maliva-ios.byteoversea.com
 DOMAIN-SUFFIX,mon-va.byteoversea.com
@@ -104,7 +102,6 @@ DOMAIN-SUFFIX,mcs16-normal-us-ttp.capcutapi.us
 DOMAIN-SUFFIX,mediation-gab-normal-sg.capcutapi.com
 DOMAIN-SUFFIX,mon.capcutapi.us
 DOMAIN-SUFFIX,mon-boot.capcutapi.com
-DOMAIN-SUFFIX,mon-ee.capcutapi.com
 DOMAIN-SUFFIX,mon-sg.capcutapi.com
 DOMAIN-SUFFIX,mon-v2-boot.capcutapi.com
 DOMAIN-SUFFIX,mon-va.capcutapi.com
@@ -267,8 +264,6 @@ DOMAIN-SUFFIX,analytics-ipv6.tiktokw.us.edgesuite.net
 DOMAIN-SUFFIX,analytics16-normal-useast5.tiktokw.us.edgesuite.net
 DOMAIN-SUFFIX,analytics16-normal-useast8.tiktokw.us.edgesuite.net
 DOMAIN-SUFFIX,mcs.tiktokw.us.edgesuite.net
-DOMAIN-SUFFIX,mon16-normal-useastred.tiktokv.eu.homeonair.net
-DOMAIN-SUFFIX,mcs16-normal-useastred.tiktokw.eu.homeonair.net
 DOMAIN-SUFFIX,p16-ad-va.ibyteimg.com
 DOMAIN-SUFFIX,p16-capcut-sg.ibyteimg.com
 DOMAIN-SUFFIX,p16-capcut-sign-sg.ibyteimg.com
@@ -277,8 +272,6 @@ DOMAIN-SUFFIX,p16-ttam-va.ibyteimg.com
 DOMAIN-SUFFIX,p19-ad-sg.ibyteimg.com
 DOMAIN-SUFFIX,p19-ttam-sg.ibyteimg.com
 DOMAIN-SUFFIX,p19-ttam-va.ibyteimg.com
-DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-DOMAIN-SUFFIX,log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 DOMAIN-SUFFIX,tiktok-perf.mncdn.com
 DOMAIN-SUFFIX,rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 DOMAIN-SUFFIX,abtest-ch.snssdk.com
@@ -317,7 +310,7 @@ DOMAIN-SUFFIX,ug.snssdk.com
 DOMAIN-SUFFIX,vas-hl-x.snssdk.com
 DOMAIN-SUFFIX,vcl-brain.snssdk.com
 DOMAIN-SUFFIX,xlog.snssdk.com
-DOMAIN-SUFFIX,mon16-normal-alisg.tiktokv.com.www.sterenwifi.com
+DOMAIN-SUFFIX,log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 DOMAIN-SUFFIX,ads.in.tiktok.com
 DOMAIN-SUFFIX,ads.us.tiktok.com
@@ -355,6 +348,7 @@ DOMAIN-SUFFIX,analytics16-normal.tiktok.com
 DOMAIN-SUFFIX,analytics16-normal-alisg.tiktok.com
 DOMAIN-SUFFIX,business-api.tiktok.com
 DOMAIN-SUFFIX,location.tiktok.com
+DOMAIN-SUFFIX,location-i18n.tiktok.com
 DOMAIN-SUFFIX,mcs-i18n.tiktok.com
 DOMAIN-SUFFIX,mcs-sg.tiktok.com
 DOMAIN-SUFFIX,mcs-va.tiktok.com
@@ -363,7 +357,6 @@ DOMAIN-SUFFIX,mssdk-i18n.tiktok.com
 DOMAIN-SUFFIX,mssdk-quic-sg.tiktok.com
 DOMAIN-SUFFIX,mssdk-sg.tiktok.com
 DOMAIN-SUFFIX,mssdk-va.tiktok.com
-DOMAIN-SUFFIX,mcs.tiktok-row.net
 DOMAIN-SUFFIX,p16-ad-va.tiktokcdn.com
 DOMAIN-SUFFIX,p16-tiktok-ads-sg.tiktokcdn.com
 DOMAIN-SUFFIX,p16-ttam-va.tiktokcdn.com
@@ -622,8 +615,6 @@ DOMAIN-SUFFIX,log22-normal-useast2a.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr-alisg.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr-useast1a.tiktokv.com
-DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com
-DOMAIN-SUFFIX,log3-normal-c-useast1a.tiktokv.com
 DOMAIN-SUFFIX,log31-normal.tiktokv.com
 DOMAIN-SUFFIX,log31-normal-alisg.tiktokv.com
 DOMAIN-SUFFIX,log31-normal-no1a.tiktokv.eu
@@ -971,7 +962,6 @@ DOMAIN-SUFFIX,log-va.capcutapi.com.ttdns2.com
 DOMAIN-SUFFIX,log-va-us-looki.capcutapi.com.ttdns2.com
 DOMAIN-SUFFIX,mediation-gab-normal-sg.capcutapi.com.ttdns2.com
 DOMAIN-SUFFIX,mon-boot.capcutapi.com.ttdns2.com
-DOMAIN-SUFFIX,mon-ee.capcutapi.com.ttdns2.com
 DOMAIN-SUFFIX,mon-sg.capcutapi.com.ttdns2.com
 DOMAIN-SUFFIX,mon-v2-boot.capcutapi.com.ttdns2.com
 DOMAIN-SUFFIX,mon-va.capcutapi.com.ttdns2.com

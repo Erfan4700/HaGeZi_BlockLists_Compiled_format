@@ -37,12 +37,7 @@ DOMAIN-SUFFIX,raka.bing.com
 DOMAIN-SUFFIX,c.bingapis.com
 DOMAIN-SUFFIX,measure.office.net.edgesuite.net
 DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
-DOMAIN-SUFFIX,ecs.nel.measure.office.net.homeonair.net
-DOMAIN-SUFFIX,excelonline.nel.measure.office.net.homeonair.net
-DOMAIN-SUFFIX,m365cdn.nel.measure.office.net.homeonair.net
-DOMAIN-SUFFIX,onenoteonline.nel.measure.office.net.homeonair.net
-DOMAIN-SUFFIX,spo.nel.measure.office.net.homeonair.net
-DOMAIN-SUFFIX,teams.nel.measure.office.net.homeonair.net
+DOMAIN-SUFFIX,measure.office.net.homeonair.net
 DOMAIN-SUFFIX,auc-visio-telemetry.officeapps.live.com
 DOMAIN-SUFFIX,brc-visio-telemetry.officeapps.live.com
 DOMAIN-SUFFIX,cac-visio-telemetry.officeapps.live.com
@@ -308,8 +303,7 @@ DOMAIN-SUFFIX,diagnostics.office.com
 DOMAIN-SUFFIX,diagnostics-eudb.office.com
 DOMAIN-SUFFIX,measure.office.com
 DOMAIN-SUFFIX,measure.office.net
-DOMAIN-SUFFIX,identity.nel.measure.office.net.intern.schreinereistumpf.de
-DOMAIN-SUFFIX,prod.editor.ads.trafficmanager.net
+DOMAIN-SUFFIX,measure.office.net.intern.schreinereistumpf.de
 DOMAIN-SUFFIX,tracker.flightview.com.trafficmanager.net
 DOMAIN-SUFFIX,events.data.trafficmanager.net
 DOMAIN-SUFFIX,vortex.data.trafficmanager.net
@@ -324,6 +318,7 @@ DOMAIN-SUFFIX,ppc-excel-telemetry.wac.trafficmanager.net
 DOMAIN-SUFFIX,ppc-powerpoint-telemetry.wac.trafficmanager.net
 DOMAIN-SUFFIX,ppc-word-telemetry.wac.trafficmanager.net
 DOMAIN-SUFFIX,word-telemetry.wac.trafficmanager.net
+DOMAIN-SUFFIX,ads.trafficmanager.net
 DOMAIN-SUFFIX,adsdk.trafficmanager.net
 DOMAIN-SUFFIX,agps-location-livenet.trafficmanager.net
 DOMAIN-SUFFIX,analytics.trafficmanager.net
@@ -347,7 +342,6 @@ DOMAIN-SUFFIX,legacywatson.trafficmanager.net
 DOMAIN-SUFFIX,o365diagtelemetry.trafficmanager.net
 DOMAIN-SUFFIX,office-events-data.trafficmanager.net
 DOMAIN-SUFFIX,oms-analytics.trafficmanager.net
-DOMAIN-SUFFIX,partnerfraudevents.trafficmanager.net
 DOMAIN-SUFFIX,pixel-sync.trafficmanager.net
 DOMAIN-SUFFIX,self-events-data.trafficmanager.net
 DOMAIN-SUFFIX,ssp-prod-eastus-nonmutt.trafficmanager.net

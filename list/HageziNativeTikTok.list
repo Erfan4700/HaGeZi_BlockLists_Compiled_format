@@ -13,12 +13,10 @@ DOMAIN-SUFFIX,gpm-mon-va.byteoversea.com
 DOMAIN-SUFFIX,gpm-mon-va-useast1a.byteoversea.com
 DOMAIN-SUFFIX,gpm-mon-va-useast2a.byteoversea.com
 DOMAIN-SUFFIX,log.byteoversea.com
-DOMAIN-SUFFIX,log-tiktok.byteoversea.net
 DOMAIN-SUFFIX,log15.byteoversea.com
 DOMAIN-SUFFIX,log16.byteoversea.com
 DOMAIN-SUFFIX,maliva-mcs.byteoversea.com
 DOMAIN-SUFFIX,maliva-mcs-useast2a.byteoversea.com
-DOMAIN-SUFFIX,mcs-tiktok.byteoversea.net
 DOMAIN-SUFFIX,mon.byteoversea.com
 DOMAIN-SUFFIX,mon-csj-maliva-ios.byteoversea.com
 DOMAIN-SUFFIX,mon-va.byteoversea.com
@@ -131,8 +129,6 @@ DOMAIN-SUFFIX,ad-instantpage-ttp2.tiktokv.us.edgesuite.net
 DOMAIN-SUFFIX,analytics-ipv6.tiktokw.us.edgesuite.net
 DOMAIN-SUFFIX,analytics16-normal-useast5.tiktokw.us.edgesuite.net
 DOMAIN-SUFFIX,analytics16-normal-useast8.tiktokw.us.edgesuite.net
-DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com.w.kunlunsl.com
-DOMAIN-SUFFIX,log3-normal-c-useast1a.tiktokv.com.w.kunlunsl.com
 DOMAIN-SUFFIX,rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 DOMAIN-SUFFIX,abtest-ch.snssdk.com
 DOMAIN-SUFFIX,analytics.snssdk.com
@@ -170,6 +166,7 @@ DOMAIN-SUFFIX,ug.snssdk.com
 DOMAIN-SUFFIX,vas-hl-x.snssdk.com
 DOMAIN-SUFFIX,vcl-brain.snssdk.com
 DOMAIN-SUFFIX,xlog.snssdk.com
+DOMAIN-SUFFIX,log19-normal-alisg.tiktokv.com.www.sterenwifi.com
 DOMAIN-SUFFIX,rtlog17-normal-alisg.tiktokv.com.www.sterenwifi.com
 DOMAIN-SUFFIX,ads.in.tiktok.com
 DOMAIN-SUFFIX,ads.us.tiktok.com
@@ -206,6 +203,7 @@ DOMAIN-SUFFIX,analytics16-normal.tiktok.com
 DOMAIN-SUFFIX,analytics16-normal-alisg.tiktok.com
 DOMAIN-SUFFIX,business-api.tiktok.com
 DOMAIN-SUFFIX,location.tiktok.com
+DOMAIN-SUFFIX,location-i18n.tiktok.com
 DOMAIN-SUFFIX,mcs-i18n.tiktok.com
 DOMAIN-SUFFIX,mcs-va.tiktok.com
 DOMAIN-SUFFIX,p19-tiktok-ads-sg.tiktokcdn.com
@@ -264,7 +262,6 @@ DOMAIN-SUFFIX,location.tiktokv.eu
 DOMAIN-SUFFIX,location-i18n.tiktokv.com
 DOMAIN-SUFFIX,location-ie.tiktokv.eu
 DOMAIN-SUFFIX,location-sg.tiktokv.com
-DOMAIN-SUFFIX,location-ttp2.tiktokv.eu
 DOMAIN-SUFFIX,location-ttp2.tiktokv.us
 DOMAIN-SUFFIX,location-v6.tiktokv.com
 DOMAIN-SUFFIX,location-v6.tiktokv.eu
@@ -328,8 +325,6 @@ DOMAIN-SUFFIX,log22-normal-useast2a.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr-alisg.tiktokv.com
 DOMAIN-SUFFIX,log22-normal-zr-useast1a.tiktokv.com
-DOMAIN-SUFFIX,log3-normal-c-alisg.tiktokv.com
-DOMAIN-SUFFIX,log3-normal-c-useast1a.tiktokv.com
 DOMAIN-SUFFIX,log31-normal.tiktokv.com
 DOMAIN-SUFFIX,log31-normal-alisg.tiktokv.com
 DOMAIN-SUFFIX,log31-normal-no1a.tiktokv.eu
