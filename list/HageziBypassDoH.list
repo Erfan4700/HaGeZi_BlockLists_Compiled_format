@@ -546,7 +546,6 @@ DOMAIN-SUFFIX,dns.oliviertv.co.za
 DOMAIN-SUFFIX,dns.rawalker.co.nz
 DOMAIN-SUFFIX,dns.safesurfer.co.nz
 DOMAIN-SUFFIX,dns.skuy.co.id
-DOMAIN-SUFFIX,dns.spil.co.id
 DOMAIN-SUFFIX,dns.srinivasrao.co.in
 DOMAIN-SUFFIX,dns1.thylacine.co.nz
 DOMAIN-SUFFIX,dns2.thylacine.co.nz
@@ -784,7 +783,6 @@ DOMAIN-SUFFIX,fdns1.dismail.de
 DOMAIN-SUFFIX,fdns2.dismail.de
 DOMAIN-SUFFIX,adguard.diylab.in
 DOMAIN-SUFFIX,f4ckdns.dl4mt.dev
-DOMAIN-SUFFIX,dns.dlinders.nl
 DOMAIN-SUFFIX,home.dlinkddns.com
 DOMAIN-SUFFIX,fargos2.dns.army
 DOMAIN-SUFFIX,homec92.dns.army
@@ -2061,11 +2059,7 @@ DOMAIN-SUFFIX,chungocoai.name.vn
 DOMAIN-SUFFIX,dns.narl.app
 DOMAIN-SUFFIX,dns.nas-server.ru
 DOMAIN-SUFFIX,adguard.nasaud.info
-DOMAIN-SUFFIX,ae-fuj-w-p-1.nashkan.net
-DOMAIN-SUFFIX,ae-fuj-w-p-2.nashkan.net
-DOMAIN-SUFFIX,ae-fuj-w-p-3.nashkan.net
 DOMAIN-SUFFIX,au-syd-w-f-1.nashkan.net
-DOMAIN-SUFFIX,au-syd-w-p-1.nashkan.net
 DOMAIN-SUFFIX,de-fra-w-f-1.nashkan.net
 DOMAIN-SUFFIX,de-fra-w-f-2.nashkan.net
 DOMAIN-SUFFIX,de-fra-w-f-3.nashkan.net
@@ -2073,17 +2067,11 @@ DOMAIN-SUFFIX,de-fra-w-p-1.nashkan.net
 DOMAIN-SUFFIX,de-fsn-w-p-1.nashkan.net
 DOMAIN-SUFFIX,fi-hel-w-f-2.nashkan.net
 DOMAIN-SUFFIX,fi-hel-w-p-1.nashkan.net
-DOMAIN-SUFFIX,gb-cov-w-f-1.nashkan.net
-DOMAIN-SUFFIX,gb-cov-w-f-2.nashkan.net
-DOMAIN-SUFFIX,gb-cov-w-p-1.nashkan.net
 DOMAIN-SUFFIX,gb-lon-w-f-1.nashkan.net
 DOMAIN-SUFFIX,gb-lon-w-p-1.nashkan.net
 DOMAIN-SUFFIX,gb-lon-w-p-2.nashkan.net
 DOMAIN-SUFFIX,jp-tyo-w-p-1.nashkan.net
 DOMAIN-SUFFIX,kz-pav-w-p-1.nashkan.net
-DOMAIN-SUFFIX,nl-ams-w-p-1.nashkan.net
-DOMAIN-SUFFIX,nl-dro-w-f-1.nashkan.net
-DOMAIN-SUFFIX,nl-dro-w-p-1.nashkan.net
 DOMAIN-SUFFIX,pl-waw-w-p-2.nashkan.net
 DOMAIN-SUFFIX,ro-buc-w-f-1.nashkan.net
 DOMAIN-SUFFIX,ro-buc-w-p-1.nashkan.net
@@ -2094,11 +2082,6 @@ DOMAIN-SUFFIX,us-chi-w-p-1.nashkan.net
 DOMAIN-SUFFIX,us-dal-w-p-1.nashkan.net
 DOMAIN-SUFFIX,us-hil-w-f-1.nashkan.net
 DOMAIN-SUFFIX,us-hil-w-p-1.nashkan.net
-DOMAIN-SUFFIX,us-jac-w-f-1.nashkan.net
-DOMAIN-SUFFIX,us-jac-w-p-1.nashkan.net
-DOMAIN-SUFFIX,us-kan-w-f-1.nashkan.net
-DOMAIN-SUFFIX,us-kan-w-p-1.nashkan.net
-DOMAIN-SUFFIX,us-lax-w-f-1.nashkan.net
 DOMAIN-SUFFIX,us-nyc-w-f-1.nashkan.net
 DOMAIN-SUFFIX,us-nyc-w-p-1.nashkan.net
 DOMAIN-SUFFIX,us-saj-w-f-1.nashkan.net
@@ -2377,9 +2360,12 @@ DOMAIN-SUFFIX,ny.pramanik.com
 DOMAIN-SUFFIX,office.pramanik.org
 DOMAIN-SUFFIX,dns2.prima-solusindo.com
 DOMAIN-SUFFIX,agh.printk.info
+DOMAIN-SUFFIX,hungary.privacy-dns.pw
+DOMAIN-SUFFIX,india.privacy-dns.pw
 DOMAIN-SUFFIX,las-vegas.privacy-dns.pw
 DOMAIN-SUFFIX,luxembourg.privacy-dns.pw
 DOMAIN-SUFFIX,romania.privacy-dns.pw
+DOMAIN-SUFFIX,sweden.privacy-dns.pw
 DOMAIN-SUFFIX,switzerland.privacy-dns.pw
 DOMAIN-SUFFIX,united-arab-emirates.privacy-dns.pw
 DOMAIN-SUFFIX,dns.privado.ovh
@@ -2646,7 +2632,6 @@ DOMAIN-SUFFIX,adguardhome.softcloud.pe
 DOMAIN-SUFFIX,myprivityddns.softether.net
 DOMAIN-SUFFIX,myprivityvpn.softether.net
 DOMAIN-SUFFIX,dns.sogemoge.art
-DOMAIN-SUFFIX,ns.solutics.ec
 DOMAIN-SUFFIX,ns.solutionsbest.de
 DOMAIN-SUFFIX,388024.vm.spacecore.network
 DOMAIN-SUFFIX,adguard.spaceindex.net
@@ -2659,7 +2644,6 @@ DOMAIN-SUFFIX,dns.spirio.fr
 DOMAIN-SUFFIX,hades001.spv.gg
 DOMAIN-SUFFIX,s1.srch.top
 DOMAIN-SUFFIX,adguard.sre.ovh
-DOMAIN-SUFFIX,dns2.srv-home.fr
 DOMAIN-SUFFIX,resolve.srv-pro.de
 DOMAIN-SUFFIX,resolve02.srv-pro.de
 DOMAIN-SUFFIX,resolve2.srv-pro.de
@@ -2796,7 +2780,6 @@ DOMAIN-SUFFIX,dns.timboeh.me
 DOMAIN-SUFFIX,ad.timefine.org
 DOMAIN-SUFFIX,adb.timnichollsphotography.com
 DOMAIN-SUFFIX,dns1.timothy-dev.com
-DOMAIN-SUFFIX,adguard.timoz.fr
 DOMAIN-SUFFIX,dns.tipsy.coffee
 DOMAIN-SUFFIX,adguard.titov.es
 DOMAIN-SUFFIX,dns.titov.cz
@@ -2992,6 +2975,8 @@ DOMAIN-SUFFIX,adb-wan.xaoimoon.fr
 DOMAIN-SUFFIX,dns.xcapenet.ru
 DOMAIN-SUFFIX,doh.xcom.pro
 DOMAIN-SUFFIX,dns.xdefense.in
+DOMAIN-SUFFIX,dns.xdp.es
+DOMAIN-SUFFIX,lite.xdp.es
 DOMAIN-SUFFIX,vsrv15195.customer.xenway.de
 DOMAIN-SUFFIX,doh2.gslb2.xfinity.com
 DOMAIN-SUFFIX,doh.xfinity.com
@@ -3225,7 +3210,6 @@ DOMAIN-SUFFIX,dns0.eu
 DOMAIN-SUFFIX,dns4me.net
 DOMAIN-SUFFIX,dns8.org
 DOMAIN-SUFFIX,dnsdoh.art
-DOMAIN-SUFFIX,dnsenc.com
 DOMAIN-SUFFIX,dnsforfamily.com
 DOMAIN-SUFFIX,dnsforge.de
 DOMAIN-SUFFIX,dnsguard.pub
