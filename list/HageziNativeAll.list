@@ -5,7 +5,6 @@ DOMAIN-SUFFIX,11-c3.bigdata.ctc.neo.xiaomi.com
 DOMAIN-SUFFIX,3px.axp.amazon-adsystem.com
 DOMAIN-SUFFIX,3rdupgrade.pandora.xiaomi.com
 DOMAIN-SUFFIX,5-c3.bigdata.ctc.neo.xiaomi.com
-DOMAIN-SUFFIX,75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
 DOMAIN-SUFFIX,a-ring-fallback.msedge.net
 DOMAIN-SUFFIX,a-ring.msedge.net
 DOMAIN-SUFFIX,a.hl.mi.com
@@ -623,8 +622,6 @@ DOMAIN-SUFFIX,bb-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,bd-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,bd-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,bd-rdx2-lgtvsdp-com.aws-prd.net
-DOMAIN-SUFFIX,bdapi-ads-in.heytapmobile.com
-DOMAIN-SUFFIX,bdapi-ads-sg.heytapmobile.com
 DOMAIN-SUFFIX,bds.snssdk.com
 DOMAIN-SUFFIX,be-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,be-info-lgsmartad-com.aws-prd.net
@@ -1553,7 +1550,6 @@ DOMAIN-SUFFIX,iadcontent.apple.com
 DOMAIN-SUFFIX,iadmoo.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com
 DOMAIN-SUFFIX,iadsdk.apple.com.akadns.net
-DOMAIN-SUFFIX,iadsdk.apple.com.edgekey.net
 DOMAIN-SUFFIX,iadworkbench.apple.com
 DOMAIN-SUFFIX,icosa-service-eu.allawnos.com
 DOMAIN-SUFFIX,icosa-service-fr-01.allawnos.com
@@ -1731,6 +1727,7 @@ DOMAIN-SUFFIX,jp-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,jp-rdx2-lgtvsdp-com.aws-prd.net
 DOMAIN-SUFFIX,js.cdn.applicationinsights.io
 DOMAIN-SUFFIX,js.monitor.azure.com
+DOMAIN-SUFFIX,js.monitor.azure.com.homeonair.net
 DOMAIN-SUFFIX,js0.cdn.applicationinsights.io
 DOMAIN-SUFFIX,js0.tst.applicationinsights.io
 DOMAIN-SUFFIX,js1.cdn.applicationinsights.io
@@ -1859,7 +1856,6 @@ DOMAIN-SUFFIX,lk-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,lk-info-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,ln-ring-fallback.msedge.net
 DOMAIN-SUFFIX,ln-ring.msedge.net
-DOMAIN-SUFFIX,location-i18n.tiktok.com
 DOMAIN-SUFFIX,location-i18n.tiktokv.com
 DOMAIN-SUFFIX,location-ie.tiktokv.eu
 DOMAIN-SUFFIX,location-microsoft-com.b-0005.b-msedge.net
@@ -2256,10 +2252,12 @@ DOMAIN-SUFFIX,me.apple-dns.net
 DOMAIN-SUFFIX,measure.microsoft.com
 DOMAIN-SUFFIX,measure.office.com
 DOMAIN-SUFFIX,measure.office.com.akamaized.net
+DOMAIN-SUFFIX,measure.office.com.homeonair.net
 DOMAIN-SUFFIX,measure.office.net
 DOMAIN-SUFFIX,measure.office.net.edgesuite.net
 DOMAIN-SUFFIX,measure.office.net.homeonair.net
 DOMAIN-SUFFIX,measure.office.net.intern.schreinereistumpf.de
+DOMAIN-SUFFIX,measure.office.net.wifi.microdoc.com
 DOMAIN-SUFFIX,media.pre.pandora.xiaomi.com
 DOMAIN-SUFFIX,mediation-gab-normal-sg.capcutapi.com
 DOMAIN-SUFFIX,mediation-gab-normal-sg.capcutapi.com.edgesuite.net
@@ -3440,7 +3438,6 @@ DOMAIN-SUFFIX,sys.intl.xiaomi.com
 DOMAIN-SUFFIX,sys.tv.india.xiaomi.com
 DOMAIN-SUFFIX,sz-ad-lgsmartad-com.aws-prd.net
 DOMAIN-SUFFIX,sz-info-lgsmartad-com.aws-prd.net
-DOMAIN-SUFFIX,t-ring-fallback-s2.msedge.net
 DOMAIN-SUFFIX,t-ring-fallback.msedge.net
 DOMAIN-SUFFIX,t-ring-fallbacks1.msedge.net
 DOMAIN-SUFFIX,t-ring-s2.msedge.net
