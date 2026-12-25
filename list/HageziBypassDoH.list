@@ -167,6 +167,7 @@ DOMAIN-SUFFIX,dns-family.adguard.com
 DOMAIN-SUFFIX,dns-unfiltered.adguard.com
 DOMAIN-SUFFIX,dns.adguarddns.com
 DOMAIN-SUFFIX,family.adguarddns.com
+DOMAIN-SUFFIX,unfiltered.adguarddns.com
 DOMAIN-SUFFIX,dns.adnull.com
 DOMAIN-SUFFIX,dns.adrianlam.com
 DOMAIN-SUFFIX,adguard.adrianofrongillo.ovh
@@ -843,7 +844,6 @@ DOMAIN-SUFFIX,fet02.dnscry.pt
 DOMAIN-SUFFIX,fnt01.dnscry.pt
 DOMAIN-SUFFIX,fra01.dnscry.pt
 DOMAIN-SUFFIX,fra02.dnscry.pt
-DOMAIN-SUFFIX,gdn01.dnscry.pt
 DOMAIN-SUFFIX,geg01.dnscry.pt
 DOMAIN-SUFFIX,grr01.dnscry.pt
 DOMAIN-SUFFIX,gva01.dnscry.pt
@@ -907,7 +907,6 @@ DOMAIN-SUFFIX,sin02.dnscry.pt
 DOMAIN-SUFFIX,sin03.dnscry.pt
 DOMAIN-SUFFIX,sjc01.dnscry.pt
 DOMAIN-SUFFIX,sjc02.dnscry.pt
-DOMAIN-SUFFIX,skg01.dnscry.pt
 DOMAIN-SUFFIX,slc01.dnscry.pt
 DOMAIN-SUFFIX,sof01.dnscry.pt
 DOMAIN-SUFFIX,sto01.dnscry.pt
@@ -1523,7 +1522,6 @@ DOMAIN-SUFFIX,ad.huyct.net
 DOMAIN-SUFFIX,dns.huyizhou.com
 DOMAIN-SUFFIX,dns.hva.li
 DOMAIN-SUFFIX,dns.hwtwco.uk
-DOMAIN-SUFFIX,d.hxhd.cc
 DOMAIN-SUFFIX,dns.hyas.com
 DOMAIN-SUFFIX,hkg.hytec.org
 DOMAIN-SUFFIX,ur.hytec.org
@@ -1854,7 +1852,6 @@ DOMAIN-SUFFIX,dns.lobbygod.com
 DOMAIN-SUFFIX,flat.loisy.it
 DOMAIN-SUFFIX,nas-fusion.loisy.it
 DOMAIN-SUFFIX,an.loliconapp.top
-DOMAIN-SUFFIX,adguard.londonwebnerd.cloud
 DOMAIN-SUFFIX,doh.dns1.lonet.org
 DOMAIN-SUFFIX,doh.phdns1.lonet.org
 DOMAIN-SUFFIX,doh.phdns2.lonet.org
@@ -2344,6 +2341,7 @@ DOMAIN-SUFFIX,doh.powerdns.org
 DOMAIN-SUFFIX,2.alpo.pp.ua
 DOMAIN-SUFFIX,dns.ha-dvin.pp.ua
 DOMAIN-SUFFIX,dns.korzhyk.pp.ua
+DOMAIN-SUFFIX,doh.opzmdns.pp.ua
 DOMAIN-SUFFIX,dns.xxxxxxxx.pp.ua
 DOMAIN-SUFFIX,adguard-server.pp.ua
 DOMAIN-SUFFIX,angry.pp.ua
@@ -3031,6 +3029,7 @@ DOMAIN-SUFFIX,adguard.youler.com
 DOMAIN-SUFFIX,dns.youni.win
 DOMAIN-SUFFIX,fei.youtop.top
 DOMAIN-SUFFIX,dus.ysbs.uk
+DOMAIN-SUFFIX,doh.yspv.ru
 DOMAIN-SUFFIX,dns.ytpom.ru
 DOMAIN-SUFFIX,dns2.ytpom.ru
 DOMAIN-SUFFIX,dns.yu.dev
@@ -3107,7 +3106,6 @@ DOMAIN-SUFFIX,959818.xyz
 DOMAIN-SUFFIX,966956.xyz
 DOMAIN-SUFFIX,9827015.xyz
 DOMAIN-SUFFIX,a1i3nx.dev
-DOMAIN-SUFFIX,abluehope.com
 DOMAIN-SUFFIX,abpvn.org
 DOMAIN-SUFFIX,abrakadabra.pro
 DOMAIN-SUFFIX,acomit.lk
@@ -3146,7 +3144,6 @@ DOMAIN-SUFFIX,applied-privacy.net
 DOMAIN-SUFFIX,arashi.solutions
 DOMAIN-SUFFIX,arcticstorm.ru
 DOMAIN-SUFFIX,askordom.ru
-DOMAIN-SUFFIX,atris.cyou
 DOMAIN-SUFFIX,atsilva.link
 DOMAIN-SUFFIX,austim.cloud
 DOMAIN-SUFFIX,axaxa.fun
