@@ -211,18 +211,27 @@ jobs:
           process_single_ip() {
             local NAME="$1"
             local URL="$2"
+            local TMP_FILE="tmp_${NAME}.txt"
 
-            curl -sSL -f "$URL" \
-              | grep -v '^#' \
+            curl -sSL -f --retry 5 --retry-delay 5 --retry-all-errors "$URL" -o "$TMP_FILE"
+
+            grep -v '^#' "$TMP_FILE" \
               | grep -v '^[[:space:]]*$' \
               | sed -E 's|^([0-9]+\.[0-9]+\.[0-9]+\.[0-9]+)$|\1/32|' \
               | tr -d '\r' > "output/raw/${NAME}.txt"
+
+            rm -f "$TMP_FILE"
+
+            if [ ! -s "output/raw/${NAME}.txt" ]; then
+              echo "Error: Downloaded list $NAME is empty!"
+              exit 1
+            fi
 
             compile_ip_list "$NAME"
           }
 
           for NAME in "${!IP_LISTS[@]}"; do
-            process_single_ip "$NAME" "${IP_LISTS[$NAME]}" &
+            process_single_ip "$NAME" "${IP_LISTS[$NAME]}"
           done
 
           wait
