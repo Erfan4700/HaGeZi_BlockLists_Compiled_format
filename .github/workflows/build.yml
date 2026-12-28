@@ -326,7 +326,7 @@ jobs:
           compile_domain_list "HageziNativeAll"
 
           pushd compiler-geosite >/dev/null
-          go run ./ --datapath=./data --outputname=../output/hagezi-geosite.dat
+          go run ./ --datapath=./data --outputdir=../output --outputname=hagezi-geosite.dat
           popd >/dev/null
 
           if [ ! -s output/hagezi-geosite.dat ]; then
